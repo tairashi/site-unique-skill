@@ -1,0 +1,16 @@
+dist/
+node_modules/
+output/
+.playwright-cli/
+docs/deployment.md
+docs/design-brief.md
+docs/review.md
+.env
+.env.*
+*.p8
+*.pem
+*.p12
+*.key
+*.zip
+.DS_Store
+Thumbs.db
